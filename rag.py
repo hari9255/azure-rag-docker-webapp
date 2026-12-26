@@ -53,6 +53,7 @@ def get_llm() -> ChatAnthropic:
     return ChatAnthropic(model=LLM_MODEL, max_tokens=4096, effort="low")
 
 
+
 def load_chunks():
     """Load every policy PDF and split it into chunks tagged with the document name."""
     splitter = RecursiveCharacterTextSplitter(chunk_size=700, chunk_overlap=100)
