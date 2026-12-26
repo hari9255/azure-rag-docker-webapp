@@ -1,0 +1,9 @@
+streamlit>=1.57
+langchain-anthropic>=1.7
+langchain-community>=0.4
+langchain-core>=1.9
+langchain-huggingface>=1.2
+langchain-text-splitters>=1.1
+sentence-transformers>=5.5
+pypdf>=6.0
+python-dotenv>=1.0
